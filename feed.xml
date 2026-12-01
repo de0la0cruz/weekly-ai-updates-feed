@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Weekly AI Updates</title>
+    <link>https://de0la0cruz.github.io/weekly-ai-updates-feed/</link>
+    <atom:link href="https://de0la0cruz.github.io/weekly-ai-updates-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Weekly AI Updates — a weekly sweep of what changed in Grok, X, ChatGPT, Obsidian, and Google Antigravity, narrated in Russian (deep voice, 1.45x) with an English-subtitled 1939-Technicolor video edition. By Edgar de la Cruz.</description>
+    <language>ru</language>
+    <copyright>© 2026 Edgar de la Cruz</copyright>
+    <lastBuildDate>Tue, 01 Dec 2026 22:15:00 +0000</lastBuildDate>
+    <itunes:author>Francois Demoiselle AGNG</itunes:author>
+    <itunes:owner>
+      <itunes:name>Edgar de la Cruz</itunes:name>
+      <itunes:email>edgar.delacruz9@icloud.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Technology"/>
+    <itunes:image href="https://de0la0cruz.github.io/weekly-ai-updates-feed/cover.jpg"/>
+    <image>
+      <url>https://de0la0cruz.github.io/weekly-ai-updates-feed/cover.jpg</url>
+      <title>Weekly AI Updates</title>
+      <link>https://de0la0cruz.github.io/weekly-ai-updates-feed/</link>
+    </image>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Weekly AI Updates — Tuesday, December 1, 2026 (Russian Technicolor Edition)</title>
+      <description>Episode 1. The week of Nov 25 – Dec 1, 2026, narrated in Russian: Cursor becomes Grok Build; X's creator tools package; ChatGPT live-event search and the Chat + Work merge; Obsidian still on 1.15.1; Google Antigravity's Nov 30 release; and what is waiting to update on Edgar's machines.</description>
+      <itunes:summary>Episode 1. The week of Nov 25 – Dec 1, 2026, narrated in Russian: Cursor becomes Grok Build; X's creator tools package; ChatGPT live-event search and the Chat + Work merge; Obsidian still on 1.15.1; Google Antigravity's Nov 30 release; and what is waiting to update on Edgar's machines.</itunes:summary>
+      <pubDate>Tue, 01 Dec 2026 22:15:00 +0000</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/weekly-ai-updates-feed/ep1-weekly-ai-updates-2026-12-01-ru.mp3" length="13292089" type="audio/mpeg"/>
+      <guid isPermaLink="false">weekly-ai-updates-2026-12-01-ru-ep1</guid>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>551</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/weekly-ai-updates-feed/cover.jpg"/>
+    </item>
+  </channel>
+</rss>
