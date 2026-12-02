@@ -9,15 +9,18 @@
     <link>https://de0la0cruz.github.io/weekly-ai-updates-feed/</link>
     <atom:link href="https://de0la0cruz.github.io/weekly-ai-updates-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Romantic-heroic dispatches from the machine age, spoken in Russian in the lineage of Pushkin's Eugene Onegin, Lermontov's Hero of Our Time, Dostoevsky's underground, Tolstoy's long moral weather, Novikov's free press of the Enlightenment, and the restless lyric fire of Lord Byron and Percy Bysshe Shelley. Weekly AI Updates — a weekly sweep of what changed in Grok, X, ChatGPT, Obsidian, and Google Antigravity, narrated in Russian (deep voice, 1.45x) with an English-subtitled 1939-Technicolor video edition. By Edgar de la Cruz.</description>
+    <itunes:summary>Romantic-heroic dispatches from the machine age, spoken in Russian in the lineage of Pushkin's Eugene Onegin, Lermontov's Hero of Our Time, Dostoevsky's underground, Tolstoy's long moral weather, Novikov's free press of the Enlightenment, and the restless lyric fire of Lord Byron and Percy Bysshe Shelley. Weekly AI Updates — a weekly sweep of what changed in Grok, X, ChatGPT, Obsidian, and Google Antigravity, narrated in Russian (deep voice, 1.45x) with an English-subtitled 1939-Technicolor video edition. By Edgar de la Cruz.</itunes:summary>
     <language>ru</language>
     <copyright>© 2026 Edgar de la Cruz</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 23:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:15:00 +0000</lastBuildDate>
     <itunes:author>Francois Demoiselle AGNG</itunes:author>
     <itunes:owner>
       <itunes:name>Edgar de la Cruz</itunes:name>
       <itunes:email>edgar.delacruz9@icloud.com</itunes:email>
     </itunes:owner>
-    <itunes:category text="Technology"/>
+    <itunes:category text="Technology">
+      <itunes:category text="Tech News"/>
+    </itunes:category>
     <itunes:image href="https://de0la0cruz.github.io/weekly-ai-updates-feed/cover.jpg"/>
     <image>
       <url>https://de0la0cruz.github.io/weekly-ai-updates-feed/cover.jpg</url>
@@ -28,10 +31,12 @@
     <itunes:explicit>false</itunes:explicit>
     <item>
       <title>Weekly AI Updates — Tuesday, December 1, 2026 (Russian Technicolor Edition)</title>
-      <description>Episode 1 — "A Hero of Our Machine Time." The week of Nov 25 – Dec 1, 2026, narrated in Russian with English subtitles, intercut with clouds, unicorns, reapers, and ringed hands. Episode 1. The week of Nov 25 – Dec 1, 2026, narrated in Russian: Cursor becomes Grok Build; X's creator tools package; ChatGPT live-event search and the Chat + Work merge; Obsidian still on 1.15.1; Google Antigravity's Nov 30 release; and what is waiting to update on Edgar's machines.</description>
-      <itunes:summary>Episode 1 — "A Hero of Our Machine Time." The week of Nov 25 – Dec 1, 2026, narrated in Russian with English subtitles, intercut with clouds, unicorns, reapers, and ringed hands. Episode 1. The week of Nov 25 – Dec 1, 2026, narrated in Russian: Cursor becomes Grok Build; X's creator tools package; ChatGPT live-event search and the Chat + Work merge; Obsidian still on 1.15.1; Google Antigravity's Nov 30 release; and what is waiting to update on Edgar's machines.</itunes:summary>
+      <description>Episode 1 — "A Hero of Our Machine Time." The week of Nov 25 – Dec 1, 2026, narrated in Russian with English subtitles, intercut with clouds, unicorns, reapers, and ringed hands. Headlines: Cursor becomes Grok Build; X's creator tools package; ChatGPT live-event search and the Chat + Work merge; Obsidian still on 1.15.1; Google Antigravity's Nov 30 release; and what is waiting to update on Edgar's machines.</description>
+      <itunes:summary>Episode 1 — "A Hero of Our Machine Time." The week of Nov 25 – Dec 1, 2026, narrated in Russian with English subtitles, intercut with clouds, unicorns, reapers, and ringed hands. Headlines: Cursor becomes Grok Build; X's creator tools package; ChatGPT live-event search and the Chat + Work merge; Obsidian still on 1.15.1; Google Antigravity's Nov 30 release; and what is waiting to update on Edgar's machines.</itunes:summary>
       <pubDate>Tue, 01 Dec 2026 22:15:00 +0000</pubDate>
       <enclosure url="https://de0la0cruz.github.io/weekly-ai-updates-feed/ep1-weekly-ai-updates-2026-12-01-ru.mp3" length="13292089" type="audio/mpeg"/>
+      <itunes:author>Francois Demoiselle AGNG</itunes:author>
+      <itunes:title>A Hero of Our Machine Time — Weekly AI Updates, Dec 1, 2026</itunes:title>
       <guid isPermaLink="false">weekly-ai-updates-2026-12-01-ru-ep1</guid>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
